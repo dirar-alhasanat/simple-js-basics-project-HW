@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Simple Grade Book — Arrays, Loops, If/Else, Functions</title>
+  <link rel="stylesheet" href="style.css"/>
+  <script src="script.js"></script>
+</head>
+<body>
+  <div class="container">
+    <h1>Simple Grade Book</h1>
+    <p class="subtitle">Covers: Collections (arrays/objects), looping, if/else, and functions — using plain HTML, CSS, and JS.</p>
+
+    <div class="card">
+      <h2>Add Student</h2>
+      <div class="form-row">
+        <label for="name">Name</label>
+        <input id="name" type="text" placeholder="e.g., Yasmeen">
+      </div>
+      <div class="form-row">
+        <label for="score">Score (0–100)</label>
+        <input id="score" type="number" min="0" max="100" placeholder="e.g., 85">
+      </div>
+      <div class="actions">
+        <!-- inline onclick keeps JS simple for beginners -->
+        <button onclick="addStudent()">Add Student</button>
+        <button class="secondary" onclick="clearList()">Clear All</button>
+      </div>
+      <p id="msg" class="msg"></p>
+    </div>
+
+    <div class="card">
+      <h2>Students</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>0</th>
+            <th>Name</th>
+            <th>Score</th>
+            <th>Grade</th>
+            <th>Status</th>
+          </tr>
+        </thead>
+        <tbody id="list"><!-- rows go here --></tbody>
+      </table>
+
+      <div class="summary">
+        <span>Total: <strong id="count">0</strong></span>
+        <span>Average: <strong id="avg">0</strong></span>
+      </div>
+    </div>
+  </div>
+
+  
+</body>
+</html>
